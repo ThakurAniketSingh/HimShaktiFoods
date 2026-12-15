@@ -157,4 +157,4 @@ Open **http://localhost:3000** in your browser (Admin login is at `http://localh
 
 ## 📄 License
 
-Created by **Aniket Singh Thakur** ([@ThakurAniketSingh](https://github.com/ThakurAniketSingh)).
+This project was created by **Aniket Singh** ([@ThakurAniketSingh](https://github.com/ThakurAniketSingh)). Feel free to explore, learn from, and adapt it!
